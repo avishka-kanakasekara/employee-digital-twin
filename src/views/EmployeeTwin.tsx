@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Card } from '../components/Card';
 import { Button } from '../components/Button';
-import { MessageSquare, Download, Trophy, Send, ShieldAlert, UploadCloud, TrendingUp, Award, Briefcase, Plus, FileText, CheckCircle2, Clock, Calculator } from 'lucide-react';
+import { MessageSquare, Download, Trophy, Send, ShieldAlert, UploadCloud, TrendingUp, Award, Briefcase, Plus, FileText, CheckCircle2, Clock } from 'lucide-react';
 import { Modal } from '../components/Modal';
 
 export const EmployeeTwin: React.FC = () => {
